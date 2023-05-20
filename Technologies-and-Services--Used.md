@@ -11,3 +11,6 @@
 [express](https://www.npmjs.com/package/express) -----------> `npm install express`
 [dotenv](https://www.npmjs.com/package/dotenv) -----------> `npm install dotenv`
  
+
+
+To run code on Visual studio `C:\Windows\System32\cmd.exe` --->> `code .` --->> `npm start`
