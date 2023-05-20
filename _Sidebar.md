@@ -1,0 +1,5 @@
+1. [Node.js](https://nodejs.org/en/download)
+2. [ MySQL](https://www.mysql.com/downloads/)
+3. [Postman](https://www.postman.com/downloads/)
+4. [Visual studio](https://code.visualstudio.com/download)
+5. [XAMPP](https://www.apachefriends.org/download.html)
