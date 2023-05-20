@@ -13,4 +13,4 @@
  
 
 
-To run code on Visual studio `C:\Windows\System32\cmd.exe` --->> `code .` --->> `npm start`
+To run code on Visual studio `C:\Windows\System32\cmd.exe` --->> `code .` --->> `npm start`  --->> `localhost:5000`
