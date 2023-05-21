@@ -3,5 +3,7 @@
 *  [Setting Up ](https://github.com/Sarah-Mahmoud21/jobBoardProject/wiki/Setting-Up-the-Development-Environment)
 * [Technologies Used](https://github.com/Sarah-Mahmoud21/jobBoardProject/wiki/Technologies-and-Services--Used)
 * [Description GET](https://github.com/Sarah-Mahmoud21/jobBoardProject/wiki/Description-GET-Employers--,-jobs--,-seekers-,-applications)
-* [Post](https://github.com/Sarah-Mahmoud21/jobBoardProject/wiki/Description--Post-(ADD)Employers-,-jobs-,-seekers-,-applications)
+* [Description Post](https://github.com/Sarah-Mahmoud21/jobBoardProject/wiki/Description--Post-(ADD)Employers-,-jobs-,-seekers-,-applications)
+* [PUT](https://github.com/Sarah-Mahmoud21/jobBoardProject/wiki/Description-PUT-(UPDATE)Employers-,-jobs-,-seekers-,-applications)
+* [Delete](https://github.com/Sarah-Mahmoud21/jobBoardProject/wiki/Description-Delete-:Employers-,-jobs-,-seekers-,-applications)
 * [Table of Contents](https://github.com/Sarah-Mahmoud21/jobBoardProject/wiki/Table-of-Contents)
