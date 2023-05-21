@@ -11,6 +11,8 @@
 
 ## 2- jobs 
 ### get jobs --> http://localhost:5000/jobs
+![image](https://github.com/Sarah-Mahmoud21/jobBoardProject/assets/113936694/2efd454d-d460-4468-be60-7fec4f5ec6ed)
+
 ### get jobs by id --> http://localhost:5000/jobs/111
 
 ## 3-seekers
