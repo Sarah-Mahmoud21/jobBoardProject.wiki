@@ -12,4 +12,4 @@ http://localhost:5000/seekers
 ![image](https://github.com/Sarah-Mahmoud21/jobBoardProject/assets/113936694/a546f9ce-42ea-40aa-966d-6018366d3f2a)
 
 
-## 4-POST Job :A POST HTTP request to http means that you are making a request to create a new Job seekers resource in the Job Board Project API.
+## 4-POST Job :A POST HTTP request to http means that you are making a request to create a new application resource in the Job Board Project API.
