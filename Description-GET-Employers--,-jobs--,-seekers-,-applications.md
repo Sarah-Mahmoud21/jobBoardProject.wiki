@@ -14,11 +14,18 @@
 ![image](https://github.com/Sarah-Mahmoud21/jobBoardProject/assets/113936694/2efd454d-d460-4468-be60-7fec4f5ec6ed)
 
 ### get jobs by id --> http://localhost:5000/jobs/111
+![image](https://github.com/Sarah-Mahmoud21/jobBoardProject/assets/113936694/08889a89-031c-4200-a285-4fc45ce7856b)
+
 
 ## 3-seekers
 ### get seekers--> http://localhost:5000/seekers
+![image](https://github.com/Sarah-Mahmoud21/jobBoardProject/assets/113936694/190e56a6-a34f-43aa-ad5e-27fb50e44fe4)
+
 ### get seekers by id-->   http://localhost:5000/seekers/4
+![image](https://github.com/Sarah-Mahmoud21/jobBoardProject/assets/113936694/686fa4d0-6979-4a76-bd1d-905d90754927)
 
 ## 4-applications
 ### get applications --> making a GET request to this URL in Postman would fetch the job applications associated with the job seeker having the ID "3".
 http://localhost:5000/applications/jobseeker/3
+![image](https://github.com/Sarah-Mahmoud21/jobBoardProject/assets/113936694/09d961c3-473b-4934-adcb-450dd6214f6e)
+
